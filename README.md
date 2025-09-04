@@ -1,2 +1,2 @@
-# Nails-JC-
-Menu de uñas
+# Nails-JC-(Lina)
+Manicurista profesional
